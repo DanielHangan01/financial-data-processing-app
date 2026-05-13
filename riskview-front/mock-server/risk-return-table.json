@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "asset": "Emerging Market Gov Bond",
+      "currency": "EUR",
+      "mean": 0.026,
+      "carry": 0.026,
+      "rolldown": 0.022,
+      "curve_change": 0.004,
+      "fx": 0.026,
+      "expected_loss": 0.032
+    },
+    {
+      "asset": "Emerging Market Gov Bond",
+      "currency": "EUR",
+      "mean": 0.027,
+      "carry": 0.027,
+      "rolldown": 0.027,
+      "curve_change": 0.013,
+      "fx": 0.027,
+      "expected_loss": 0.023
+    },
+    {
+      "asset": "Emerging Market Gov Bond",
+      "currency": "USD",
+      "mean": 0.031,
+      "carry": 0.031,
+      "rolldown": 0.031,
+      "curve_change": 0.035,
+      "fx": 0.031,
+      "expected_loss": 0.012
+    },
+    {
+      "asset": "Emerging Market Gov Bond",
+      "currency": "EUR",
+      "mean": 0.016,
+      "carry": 0.016,
+      "rolldown": 0.016,
+      "curve_change": 0.011,
+      "fx": 0.016,
+      "expected_loss": 0.009
+    },
+    {
+      "asset": "Emerging Market Gov Bond",
+      "currency": "EUR",
+      "mean": 0.016,
+      "carry": 0.016,
+      "rolldown": 0.029,
+      "curve_change": 0.005,
+      "fx": 0.016,
+      "expected_loss": 0.034
+    },
+    {
+      "asset": "Emerging Market Gov Bond",
+      "currency": "USD",
+      "mean": 0.017,
+      "carry": 0.017,
+      "rolldown": 0.038,
+      "curve_change": 0.023,
+      "fx": 0.017,
+      "expected_loss": 0.046
+    },
+    {
+      "asset": "Emerging Market Gov Bond",
+      "currency": "EUR",
+      "mean": 0.012,
+      "carry": 0.012,
+      "rolldown": 0.002,
+      "curve_change": 0.042,
+      "fx": 0.012,
+      "expected_loss": 0.035
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+# Run lint-staged on staged files
+npx lint-staged
+
+# Run TypeScript type checking
+echo "Running TypeScript type checking..."
+npm run type-check
+TSC_EXIT_CODE=$?
+
+if [ $TSC_EXIT_CODE -ne 0 ]; then
+  echo "TypeScript type checking failed. Commit aborted."
+  exit $TSC_EXIT_CODE
+fi

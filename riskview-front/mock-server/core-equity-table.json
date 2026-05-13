@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "region": "EMU",
+      "income_yield": 0.032,
+      "growth": 0.021,
+      "valuation": 0.008,
+      "total_return_eur": 0.03,
+      "avg_local_expected_return_10y": 0.03,
+      "avg_local_expected_return_80y": 0.012
+    },
+    {
+      "region": "USA",
+      "income_yield": 0.035,
+      "growth": 0.023,
+      "valuation": 0.009,
+      "total_return_eur": 0.033,
+      "avg_local_expected_return_10y": 0.033,
+      "avg_local_expected_return_80y": 0.012
+    },
+    {
+      "region": "UK",
+      "income_yield": 0.031,
+      "growth": 0.02,
+      "valuation": 0.007,
+      "total_return_eur": 0.029,
+      "avg_local_expected_return_10y": 0.029,
+      "avg_local_expected_return_80y": 0.012
+    },
+    {
+      "region": "JP",
+      "income_yield": 0.032,
+      "growth": 0.021,
+      "valuation": 0.008,
+      "total_return_eur": 0.03,
+      "avg_local_expected_return_10y": 0.03,
+      "avg_local_expected_return_80y": 0.012
+    },
+    {
+      "region": "MSCI EM",
+      "income_yield": 0.035,
+      "growth": 0.023,
+      "valuation": 0.009,
+      "total_return_eur": 0.033,
+      "avg_local_expected_return_10y": 0.033,
+      "avg_local_expected_return_80y": 0.012
+    },
+    {
+      "region": "China",
+      "income_yield": 0.031,
+      "growth": 0.02,
+      "valuation": 0.007,
+      "total_return_eur": 0.029,
+      "avg_local_expected_return_10y": 0.029,
+      "avg_local_expected_return_80y": 0.012
+    },
+    {
+      "region": "Taiwan",
+      "income_yield": 0.031,
+      "growth": 0.02,
+      "valuation": 0.007,
+      "total_return_eur": 0.029,
+      "avg_local_expected_return_10y": 0.029,
+      "avg_local_expected_return_80y": 0.012
+    }
+  ]
+}

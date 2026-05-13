@@ -1,0 +1,87 @@
+name: Publish Docker Images
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    types: [opened]
+    branches: ["*"]
+
+jobs:
+  build-test-and-push:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v2
+
+      - name: Cache Docker layers
+        uses: actions/cache@v3
+        with:
+          path: /tmp/.buildx-cache
+          key: ${{ runner.os }}-buildx-${{ github.sha }}
+          restore-keys: |
+            ${{ runner.os }}-buildx-
+
+      # Log in early to avoid potential push issues later
+      - name: Log in to GitHub Container Registry
+        uses: docker/login-action@v2
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      # Build single-platform image for testing
+      - name: Build image for testing
+        uses: docker/build-push-action@v3
+        with:
+          context: .
+          platforms: linux/amd64
+          load: true
+          tags: frontend-test:${{ github.sha }}
+          cache-from: type=local,src=/tmp/.buildx-cache
+          cache-to: type=local,dest=/tmp/.buildx-cache-new,mode=max
+
+      # Test the container
+      - name: Test container
+        run: |
+          docker run -d --name frontend-test -p 3000:3000 frontend-test:${{ github.sha }}
+          # Wait for container to start
+          sleep 30
+          # Check if container is running
+          if ! docker ps | grep frontend-test; then
+            echo "Container failed to start"
+            docker logs frontend-test
+            exit 1
+          fi
+          # Check if Next.js is responding
+          if ! curl -f http://localhost:3000 > /dev/null 2>&1; then
+            echo "Next.js app is not responding"
+            docker logs frontend-test
+            exit 1
+          fi
+
+      # Build and push multi-platform image if tests pass
+      - name: Build and push multi-platform image
+        uses: docker/build-push-action@v3
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: |
+            ${{ format('ghcr.io/danielhangan01/riskview-front/frontend:pr-{0}', github.event.pull_request.number || github.run_number) }}
+            ${{ github.event_name != 'pull_request' && 'ghcr.io/danielhangan01/riskview-front/frontend:latest' || '' }}
+          cache-from: type=local,src=/tmp/.buildx-cache
+          cache-to: type=local,dest=/tmp/.buildx-cache-new,mode=max
+
+      - name: Move cache
+        run: |
+          rm -rf /tmp/.buildx-cache
+          mv /tmp/.buildx-cache-new /tmp/.buildx-cache

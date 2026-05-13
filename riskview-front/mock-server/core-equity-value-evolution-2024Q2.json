@@ -1,0 +1,182 @@
+{
+  "assets": [
+    { "id": 1, "name": "EUR Cash EUR", "currency": "EUR" },
+    { "id": 2, "name": "Global Bonds EUR", "currency": "EUR" },
+    { "id": 3, "name": "US Equities EUR", "currency": "EUR" },
+    { "id": 4, "name": "Equities Emerging Markets USD", "currency": "USD" },
+    {
+      "id": 5,
+      "name": "Infrastructure Equity Core Plus EUR",
+      "currency": "EUR"
+    }
+  ],
+  "data": [
+    {
+      "name": "2024-03-31",
+      "values": [
+        { "asset_id": 1, "decomposition_value": "income-yield", "value": 0.05 },
+        { "asset_id": 1, "decomposition_value": "growth", "value": 0.06 },
+        { "asset_id": 1, "decomposition_value": "valuation", "value": 0.07 },
+        { "asset_id": 1, "decomposition_value": "total_return", "value": 0.08 },
+        {
+          "asset_id": 2,
+          "decomposition_value": "income-yield",
+          "value": 0.045
+        },
+        { "asset_id": 2, "decomposition_value": "growth", "value": 0.055 },
+        { "asset_id": 2, "decomposition_value": "valuation", "value": 0.065 },
+        {
+          "asset_id": 2,
+          "decomposition_value": "total_return",
+          "value": 0.075
+        },
+        { "asset_id": 3, "decomposition_value": "income-yield", "value": 0.04 },
+        { "asset_id": 3, "decomposition_value": "growth", "value": 0.05 },
+        { "asset_id": 3, "decomposition_value": "valuation", "value": 0.06 },
+        { "asset_id": 3, "decomposition_value": "total_return", "value": 0.07 },
+        {
+          "asset_id": 4,
+          "decomposition_value": "income-yield",
+          "value": 0.045
+        },
+        { "asset_id": 4, "decomposition_value": "growth", "value": 0.065 },
+        { "asset_id": 4, "decomposition_value": "valuation", "value": 0.07 },
+        {
+          "asset_id": 4,
+          "decomposition_value": "total_return",
+          "value": 0.075
+        },
+        {
+          "asset_id": 5,
+          "decomposition_value": "income-yield",
+          "value": 0.063
+        },
+        { "asset_id": 5, "decomposition_value": "growth", "value": 0.063 },
+        { "asset_id": 5, "decomposition_value": "valuation", "value": 0.063 },
+        { "asset_id": 5, "decomposition_value": "total_return", "value": 0.063 }
+      ]
+    },
+    {
+      "name": "2025-03-31",
+      "values": [
+        {
+          "asset_id": 1,
+          "decomposition_value": "income-yield",
+          "value": 0.051
+        },
+        { "asset_id": 1, "decomposition_value": "growth", "value": 0.061 },
+        { "asset_id": 1, "decomposition_value": "valuation", "value": 0.071 },
+        {
+          "asset_id": 1,
+          "decomposition_value": "total_return",
+          "value": 0.081
+        },
+        {
+          "asset_id": 2,
+          "decomposition_value": "income-yield",
+          "value": 0.046
+        },
+        { "asset_id": 2, "decomposition_value": "growth", "value": 0.056 },
+        { "asset_id": 2, "decomposition_value": "valuation", "value": 0.066 },
+        {
+          "asset_id": 2,
+          "decomposition_value": "total_return",
+          "value": 0.076
+        },
+        {
+          "asset_id": 3,
+          "decomposition_value": "income-yield",
+          "value": 0.041
+        },
+        { "asset_id": 3, "decomposition_value": "growth", "value": 0.051 },
+        { "asset_id": 3, "decomposition_value": "valuation", "value": 0.061 },
+        {
+          "asset_id": 3,
+          "decomposition_value": "total_return",
+          "value": 0.071
+        },
+        {
+          "asset_id": 4,
+          "decomposition_value": "income-yield",
+          "value": 0.046
+        },
+        { "asset_id": 4, "decomposition_value": "growth", "value": 0.066 },
+        { "asset_id": 4, "decomposition_value": "valuation", "value": 0.071 },
+        {
+          "asset_id": 4,
+          "decomposition_value": "total_return",
+          "value": 0.076
+        },
+        {
+          "asset_id": 5,
+          "decomposition_value": "income-yield",
+          "value": 0.063
+        },
+        { "asset_id": 5, "decomposition_value": "growth", "value": 0.063 },
+        { "asset_id": 5, "decomposition_value": "valuation", "value": 0.063 },
+        { "asset_id": 5, "decomposition_value": "total_return", "value": 0.063 }
+      ]
+    },
+    {
+      "name": "2026-03-31",
+      "values": [
+        {
+          "asset_id": 1,
+          "decomposition_value": "income-yield",
+          "value": 0.052
+        },
+        { "asset_id": 1, "decomposition_value": "growth", "value": 0.062 },
+        { "asset_id": 1, "decomposition_value": "valuation", "value": 0.072 },
+        {
+          "asset_id": 1,
+          "decomposition_value": "total_return",
+          "value": 0.082
+        },
+        {
+          "asset_id": 2,
+          "decomposition_value": "income-yield",
+          "value": 0.047
+        },
+        { "asset_id": 2, "decomposition_value": "growth", "value": 0.057 },
+        { "asset_id": 2, "decomposition_value": "valuation", "value": 0.067 },
+        {
+          "asset_id": 2,
+          "decomposition_value": "total_return",
+          "value": 0.077
+        },
+        {
+          "asset_id": 3,
+          "decomposition_value": "income-yield",
+          "value": 0.042
+        },
+        { "asset_id": 3, "decomposition_value": "growth", "value": 0.052 },
+        { "asset_id": 3, "decomposition_value": "valuation", "value": 0.062 },
+        {
+          "asset_id": 3,
+          "decomposition_value": "total_return",
+          "value": 0.072
+        },
+        {
+          "asset_id": 4,
+          "decomposition_value": "income-yield",
+          "value": 0.047
+        },
+        { "asset_id": 4, "decomposition_value": "growth", "value": 0.067 },
+        { "asset_id": 4, "decomposition_value": "valuation", "value": 0.072 },
+        {
+          "asset_id": 4,
+          "decomposition_value": "total_return",
+          "value": 0.077
+        },
+        {
+          "asset_id": 5,
+          "decomposition_value": "income-yield",
+          "value": 0.063
+        },
+        { "asset_id": 5, "decomposition_value": "growth", "value": 0.063 },
+        { "asset_id": 5, "decomposition_value": "valuation", "value": 0.063 },
+        { "asset_id": 5, "decomposition_value": "total_return", "value": 0.063 }
+      ]
+    }
+  ]
+}

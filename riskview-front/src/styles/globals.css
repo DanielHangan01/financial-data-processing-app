@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #006192;
+  --primaryTextColor: #1f2937;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #006192;
+    --foreground: #ededed;
+    --primaryTextColor: #1f2937;
+  }
+}
+
+/* This can make the default text color our primary text color,
+it could be tedious to change everywhere where you don't want it individually though..
+ It's also tedious to make all text elsewhere individually the primaryTextColor.. Your call.*/
+
+/* * {
+  color: var(--primaryTextColor);
+} */
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family:
+    Inter,
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+}

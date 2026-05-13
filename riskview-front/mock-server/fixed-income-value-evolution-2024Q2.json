@@ -1,0 +1,220 @@
+{
+  "assets": [
+    { "id": 1, "name": "EUR Cash EUR", "currency": "EUR" },
+    { "id": 2, "name": "Global Bonds EUR", "currency": "EUR" },
+    { "id": 3, "name": "US Equities EUR", "currency": "EUR" },
+    { "id": 4, "name": "Equities Emerging Markets USD", "currency": "USD" },
+    {
+      "id": 5,
+      "name": "Infrastructure Equity Core Plus EUR",
+      "currency": "EUR"
+    }
+  ],
+  "data": [
+    {
+      "name": "2024-03-31",
+      "values": [
+        { "asset_id": 1, "decomposition_value": "carry", "value": 0.01 },
+        { "asset_id": 1, "decomposition_value": "rolldown", "value": 0.0 },
+        { "asset_id": 1, "decomposition_value": "curve-change", "value": 0.0 },
+        {
+          "asset_id": 1,
+          "decomposition_value": "expected-loss",
+          "value": -0.0
+        },
+        { "asset_id": 1, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 1, "decomposition_value": "total_return", "value": 0.01 },
+        { "asset_id": 2, "decomposition_value": "carry", "value": 0.02 },
+        { "asset_id": 2, "decomposition_value": "rolldown", "value": 0.01 },
+        {
+          "asset_id": 2,
+          "decomposition_value": "curve-change",
+          "value": -0.01
+        },
+        {
+          "asset_id": 2,
+          "decomposition_value": "expected-loss",
+          "value": -0.01
+        },
+        { "asset_id": 2, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 2, "decomposition_value": "total_return", "value": 0.01 },
+        { "asset_id": 3, "decomposition_value": "carry", "value": 0.03 },
+        { "asset_id": 3, "decomposition_value": "rolldown", "value": 0.02 },
+        {
+          "asset_id": 3,
+          "decomposition_value": "curve-change",
+          "value": -0.01
+        },
+        {
+          "asset_id": 3,
+          "decomposition_value": "expected-loss",
+          "value": -0.02
+        },
+        { "asset_id": 3, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 3, "decomposition_value": "total_return", "value": 0.02 },
+        { "asset_id": 4, "decomposition_value": "carry", "value": 0.04 },
+        { "asset_id": 4, "decomposition_value": "rolldown", "value": 0.03 },
+        { "asset_id": 4, "decomposition_value": "curve-change", "value": 0.0 },
+        {
+          "asset_id": 4,
+          "decomposition_value": "expected-loss",
+          "value": -0.03
+        },
+        { "asset_id": 4, "decomposition_value": "fx-return", "value": 0.01 },
+        { "asset_id": 4, "decomposition_value": "total_return", "value": 0.05 },
+        { "asset_id": 5, "decomposition_value": "carry", "value": 0.02 },
+        { "asset_id": 5, "decomposition_value": "rolldown", "value": 0.01 },
+        {
+          "asset_id": 5,
+          "decomposition_value": "curve-change",
+          "value": -0.02
+        },
+        {
+          "asset_id": 5,
+          "decomposition_value": "expected-loss",
+          "value": -0.01
+        },
+        { "asset_id": 5, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 5, "decomposition_value": "total_return", "value": 0.02 }
+      ]
+    },
+    {
+      "name": "2025-03-31",
+      "values": [
+        { "asset_id": 1, "decomposition_value": "carry", "value": 0.02 },
+        { "asset_id": 1, "decomposition_value": "rolldown", "value": 0.0 },
+        { "asset_id": 1, "decomposition_value": "curve-change", "value": 0.0 },
+        {
+          "asset_id": 1,
+          "decomposition_value": "expected-loss",
+          "value": -0.0
+        },
+        { "asset_id": 1, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 1, "decomposition_value": "total_return", "value": 0.02 },
+        { "asset_id": 2, "decomposition_value": "carry", "value": 0.03 },
+        { "asset_id": 2, "decomposition_value": "rolldown", "value": 0.01 },
+        {
+          "asset_id": 2,
+          "decomposition_value": "curve-change",
+          "value": -0.02
+        },
+        {
+          "asset_id": 2,
+          "decomposition_value": "expected-loss",
+          "value": -0.01
+        },
+        { "asset_id": 2, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 2, "decomposition_value": "total_return", "value": 0.01 },
+        { "asset_id": 3, "decomposition_value": "carry", "value": 0.04 },
+        { "asset_id": 3, "decomposition_value": "rolldown", "value": 0.02 },
+        {
+          "asset_id": 3,
+          "decomposition_value": "curve-change",
+          "value": -0.02
+        },
+        {
+          "asset_id": 3,
+          "decomposition_value": "expected-loss",
+          "value": -0.02
+        },
+        { "asset_id": 3, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 3, "decomposition_value": "total_return", "value": 0.02 },
+        { "asset_id": 4, "decomposition_value": "carry", "value": 0.05 },
+        { "asset_id": 4, "decomposition_value": "rolldown", "value": 0.03 },
+        {
+          "asset_id": 4,
+          "decomposition_value": "curve-change",
+          "value": -0.01
+        },
+        {
+          "asset_id": 4,
+          "decomposition_value": "expected-loss",
+          "value": -0.03
+        },
+        { "asset_id": 4, "decomposition_value": "fx-return", "value": 0.01 },
+        { "asset_id": 4, "decomposition_value": "total_return", "value": 0.05 },
+        { "asset_id": 5, "decomposition_value": "carry", "value": 0.03 },
+        { "asset_id": 5, "decomposition_value": "rolldown", "value": 0.01 },
+        {
+          "asset_id": 5,
+          "decomposition_value": "curve-change",
+          "value": -0.03
+        },
+        {
+          "asset_id": 5,
+          "decomposition_value": "expected-loss",
+          "value": -0.01
+        },
+        { "asset_id": 5, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 5, "decomposition_value": "total_return", "value": 0.02 }
+      ]
+    },
+    {
+      "name": "2026-03-31",
+      "values": [
+        { "asset_id": 1, "decomposition_value": "carry", "value": 0.02 },
+        { "asset_id": 1, "decomposition_value": "rolldown", "value": 0.0 },
+        { "asset_id": 1, "decomposition_value": "curve-change", "value": 0.0 },
+        {
+          "asset_id": 1,
+          "decomposition_value": "expected-loss",
+          "value": -0.0
+        },
+        { "asset_id": 1, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 1, "decomposition_value": "total_return", "value": 0.02 },
+        { "asset_id": 2, "decomposition_value": "carry", "value": 0.04 },
+        { "asset_id": 2, "decomposition_value": "rolldown", "value": 0.02 },
+        {
+          "asset_id": 2,
+          "decomposition_value": "curve-change",
+          "value": -0.01
+        },
+        {
+          "asset_id": 2,
+          "decomposition_value": "expected-loss",
+          "value": -0.01
+        },
+        { "asset_id": 2, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 2, "decomposition_value": "total_return", "value": 0.03 },
+        { "asset_id": 3, "decomposition_value": "carry", "value": 0.05 },
+        { "asset_id": 3, "decomposition_value": "rolldown", "value": 0.03 },
+        {
+          "asset_id": 3,
+          "decomposition_value": "curve-change",
+          "value": -0.01
+        },
+        {
+          "asset_id": 3,
+          "decomposition_value": "expected-loss",
+          "value": -0.03
+        },
+        { "asset_id": 3, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 3, "decomposition_value": "total_return", "value": 0.03 },
+        { "asset_id": 4, "decomposition_value": "carry", "value": 0.06 },
+        { "asset_id": 4, "decomposition_value": "rolldown", "value": 0.04 },
+        { "asset_id": 4, "decomposition_value": "curve-change", "value": 0.0 },
+        {
+          "asset_id": 4,
+          "decomposition_value": "expected-loss",
+          "value": -0.04
+        },
+        { "asset_id": 4, "decomposition_value": "fx-return", "value": 0.01 },
+        { "asset_id": 4, "decomposition_value": "total_return", "value": 0.06 },
+        { "asset_id": 5, "decomposition_value": "carry", "value": 0.04 },
+        { "asset_id": 5, "decomposition_value": "rolldown", "value": 0.02 },
+        {
+          "asset_id": 5,
+          "decomposition_value": "curve-change",
+          "value": -0.02
+        },
+        {
+          "asset_id": 5,
+          "decomposition_value": "expected-loss",
+          "value": -0.01
+        },
+        { "asset_id": 5, "decomposition_value": "fx-return", "value": 0.0 },
+        { "asset_id": 5, "decomposition_value": "total_return", "value": 0.03 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "asset_class": "CASH",
+    "asset": "EUR Cash EUR",
+    "currency": "EUR",
+    "mean_return": 0.147,
+    "mean_volatility": 0.073,
+    "var_1": 0.025,
+    "cvar_1": 0.035,
+    "var_5": 0.029,
+    "cvar_5": 0.032
+  },
+  {
+    "asset_class": "CASH",
+    "asset": "USD Cash USD",
+    "currency": "USD",
+    "mean_return": 0.235,
+    "mean_volatility": 0.092,
+    "var_1": 0.048,
+    "cvar_1": 0.045,
+    "var_5": 0.054,
+    "cvar_5": 0.053
+  },
+  {
+    "asset_class": "BONDS",
+    "asset": "EFFAS EMU Gov Bonds 1-5 Years EUR",
+    "currency": "EUR",
+    "mean_return": 0.212,
+    "mean_volatility": 0.014,
+    "var_1": -0.032,
+    "cvar_1": -0.047,
+    "var_5": -0.102,
+    "cvar_5": -0.111
+  },
+  {
+    "asset_class": "BONDS",
+    "asset": "EFFAS US Gov Bonds 1-5 Years EUR",
+    "currency": "EUR",
+    "mean_return": 0.17,
+    "mean_volatility": 0.189,
+    "var_1": -0.245,
+    "cvar_1": -0.266,
+    "var_5": -0.309,
+    "cvar_5": -0.281
+  },
+  {
+    "asset_class": "BONDS",
+    "asset": "EMU Gov Bonds 10+ Years EUR",
+    "currency": "EUR",
+    "mean_return": 0.266,
+    "mean_volatility": 0.261,
+    "var_1": -0.185,
+    "cvar_1": -0.242,
+    "var_5": -0.212,
+    "cvar_5": -0.255
+  },
+  {
+    "asset_class": "EQUITIES",
+    "asset": "Equities Europe EUR",
+    "currency": "EUR",
+    "mean_return": 0.295,
+    "mean_volatility": 0.268,
+    "var_1": -0.384,
+    "cvar_1": -0.436,
+    "var_5": -0.397,
+    "cvar_5": -0.396
+  },
+  {
+    "asset_class": "EQUITIES",
+    "asset": "Equities US EUR",
+    "currency": "EUR",
+    "mean_return": 0.179,
+    "mean_volatility": 0.199,
+    "var_1": -0.256,
+    "cvar_1": -0.295,
+    "var_5": -0.257,
+    "cvar_5": -0.276
+  },
+  {
+    "asset_class": "MISC",
+    "asset": "Commodities EUR",
+    "currency": "EUR",
+    "mean_return": 0.126,
+    "mean_volatility": 0.133,
+    "var_1": -0.195,
+    "cvar_1": -0.232,
+    "var_5": -0.251,
+    "cvar_5": -0.266
+  },
+  {
+    "asset_class": "EQUITIES",
+    "asset": "Equities Emerging Markets EUR",
+    "currency": "EUR",
+    "mean_return": 0.208,
+    "mean_volatility": 0.264,
+    "var_1": -0.271,
+    "cvar_1": -0.308,
+    "var_5": -0.336,
+    "cvar_5": -0.344
+  },
+  {
+    "asset_class": "MISC",
+    "asset": "Infrastructure Equity Core Plus EUR",
+    "currency": "EUR",
+    "mean_return": 0.288,
+    "mean_volatility": 0.214,
+    "var_1": -0.313,
+    "cvar_1": -0.366,
+    "var_5": -0.258,
+    "cvar_5": -0.285
+  },
+  {
+    "asset_class": "MISC",
+    "asset": "Private Equity Global EUR",
+    "currency": "EUR",
+    "mean_return": 0.275,
+    "mean_volatility": 0.251,
+    "var_1": -0.307,
+    "cvar_1": -0.352,
+    "var_5": -0.339,
+    "cvar_5": -0.329
+  },
+  {
+    "asset_class": "BONDS",
+    "asset": "Emerging Market Gov Bonds HC HEUR",
+    "currency": "EUR",
+    "mean_return": 0.289,
+    "mean_volatility": 0.168,
+    "var_1": -0.243,
+    "cvar_1": -0.291,
+    "var_5": -0.279,
+    "cvar_5": -0.295
+  },
+  {
+    "asset_class": "CASH",
+    "asset": "EURIBOR 3M EUR",
+    "currency": "EUR",
+    "mean_return": 0.092,
+    "mean_volatility": 0.095,
+    "var_1": 0.042,
+    "cvar_1": 0.035,
+    "var_5": 0.052,
+    "cvar_5": 0.048
+  },
+  {
+    "asset_class": "BONDS",
+    "asset": "Global Corp Bonds HEUR",
+    "currency": "EUR",
+    "mean_return": 0.156,
+    "mean_volatility": 0.204,
+    "var_1": -0.302,
+    "cvar_1": -0.324,
+    "var_5": -0.308,
+    "cvar_5": -0.299
+  },
+  {
+    "asset_class": "EQUITIES",
+    "asset": "Equities Developed World EUR",
+    "currency": "EUR",
+    "mean_return": 0.117,
+    "mean_volatility": 0.204,
+    "var_1": -0.344,
+    "cvar_1": -0.381,
+    "var_5": -0.263,
+    "cvar_5": -0.296
+  },
+  {
+    "asset_class": "MISC",
+    "asset": "Volatility EUR",
+    "currency": "EUR",
+    "mean_return": 0.097,
+    "mean_volatility": 0.071,
+    "var_1": -0.126,
+    "cvar_1": -0.153,
+    "var_5": 0.024,
+    "cvar_5": 0.031
+  },
+  {
+    "asset_class": "BONDS",
+    "asset": "US Corp Bonds HEUR",
+    "currency": "EUR",
+    "mean_return": 0.089,
+    "mean_volatility": 0.249,
+    "var_1": -0.373,
+    "cvar_1": -0.411,
+    "var_5": -0.318,
+    "cvar_5": -0.344
+  },
+  {
+    "asset_class": "EQUITIES",
+    "asset": "Equities Emerging Markets USD",
+    "currency": "USD",
+    "mean_return": 0.226,
+    "mean_volatility": 0.221,
+    "var_1": -0.442,
+    "cvar_1": -0.485,
+    "var_5": -0.382,
+    "cvar_5": -0.394
+  },
+  {
+    "asset_class": "MISC",
+    "asset": "Private Debt Global EUR",
+    "currency": "EUR",
+    "mean_return": 0.222,
+    "mean_volatility": 0.245,
+    "var_1": -0.275,
+    "cvar_1": -0.315,
+    "var_5": -0.287,
+    "cvar_5": -0.295
+  }
+]

@@ -1,0 +1,22 @@
+#!/bin/sh
+. "$(dirname "$0")/_/husky.sh"
+
+echo "Running ESLint on the entire project..."
+npm run lint
+ESLINT_EXIT_CODE=$?
+
+if [ $ESLINT_EXIT_CODE -ne 0 ]; then
+  echo "ESLint found issues. Please run 'npm run lint:fix' to automatically fix them."
+  exit $ESLINT_EXIT_CODE
+fi
+
+echo "Checking code formatting with Prettier..."
+npm run format:check
+PRETTIER_EXIT_CODE=$?
+
+if [ $PRETTIER_EXIT_CODE -ne 0 ]; then
+  echo "Prettier found formatting issues. Please run 'npm run format' to automatically fix them."
+  exit $PRETTIER_EXIT_CODE
+fi
+
+echo "All pre-push checks passed. Proceeding with push."

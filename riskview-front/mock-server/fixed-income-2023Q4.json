@@ -1,0 +1,262 @@
+[
+  {
+    "asset": "EFFAS EMU Gov Bonds 1-5 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0321,
+    "rolldown": 0.0031,
+    "curve_change": 0.0007,
+    "expected_loss": -0.0043,
+    "fx_return": 0.004,
+    "total_return": 0.0356
+  },
+  {
+    "asset": "EFFAS US Gov Bonds 1-5 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0389,
+    "rolldown": 0.0034,
+    "curve_change": 0.0002,
+    "expected_loss": -0.0021,
+    "fx_return": 0.0035,
+    "total_return": 0.044
+  },
+  {
+    "asset": "EMU Gov Bonds 0-1 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0361,
+    "rolldown": 0.0018,
+    "curve_change": 0.0022,
+    "expected_loss": -0.0025,
+    "fx_return": 0.0034,
+    "total_return": 0.0409
+  },
+  {
+    "asset": "EMU Gov Bonds 10+ Years EUR",
+    "currency": "EUR",
+    "carry": 0.0334,
+    "rolldown": 0.0004,
+    "curve_change": 0.0023,
+    "expected_loss": -0.0021,
+    "fx_return": 0.0042,
+    "total_return": 0.0378
+  },
+  {
+    "asset": "EMU Gov Bonds 1-10 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0398,
+    "rolldown": 0.0013,
+    "curve_change": -0.0006,
+    "expected_loss": -0.0022,
+    "fx_return": 0.0046,
+    "total_return": 0.0419
+  },
+  {
+    "asset": "EMU Gov Bonds 15+ Years EUR",
+    "currency": "EUR",
+    "carry": 0.0362,
+    "rolldown": 0.0016,
+    "curve_change": -0.0007,
+    "expected_loss": -0.0018,
+    "fx_return": 0.0045,
+    "total_return": 0.0403
+  },
+  {
+    "asset": "EMU Gov Bonds AAA 1-10 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0212,
+    "rolldown": 0.0038,
+    "curve_change": 0.0027,
+    "expected_loss": -0.0045,
+    "fx_return": 0.002,
+    "total_return": 0.0243
+  },
+  {
+    "asset": "EMU Gov Bonds AAA-AA 1-10 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0256,
+    "rolldown": 0.0021,
+    "curve_change": 0.0031,
+    "expected_loss": -0.0033,
+    "fx_return": 0.0027,
+    "total_return": 0.0282
+  },
+  {
+    "asset": "EMU Gov Bonds EUR",
+    "currency": "EUR",
+    "carry": 0.0294,
+    "rolldown": 0.0012,
+    "curve_change": 0.0015,
+    "expected_loss": -0.0019,
+    "fx_return": 0.0037,
+    "total_return": 0.0328
+  },
+  {
+    "asset": "EMU Gov Bonds ex Germany EUR",
+    "currency": "EUR",
+    "carry": 0.0307,
+    "rolldown": 0.0016,
+    "curve_change": 0.0005,
+    "expected_loss": -0.0026,
+    "fx_return": 0.004,
+    "total_return": 0.0333
+  },
+  {
+    "asset": "German Gov Bonds 10+ Years EUR",
+    "currency": "EUR",
+    "carry": 0.0281,
+    "rolldown": 0.0013,
+    "curve_change": -0.0012,
+    "expected_loss": -0.0032,
+    "fx_return": 0.0032,
+    "total_return": 0.0283
+  },
+  {
+    "asset": "German Gov Bonds 1-10 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0359,
+    "rolldown": 0.0024,
+    "curve_change": 0.0005,
+    "expected_loss": -0.0025,
+    "fx_return": 0.004,
+    "total_return": 0.0393
+  },
+  {
+    "asset": "German Gov Bonds EUR",
+    "currency": "EUR",
+    "carry": 0.0327,
+    "rolldown": 0.0005,
+    "curve_change": 0.0021,
+    "expected_loss": -0.0021,
+    "fx_return": 0.0039,
+    "total_return": 0.0369
+  },
+  {
+    "asset": "Gov Bonds AA 10 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0342,
+    "rolldown": 0.001,
+    "curve_change": 0.0024,
+    "expected_loss": -0.0031,
+    "fx_return": 0.0019,
+    "total_return": 0.0358
+  },
+  {
+    "asset": "Gov Bonds AA 15 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0217,
+    "rolldown": 0.0038,
+    "curve_change": -0.0009,
+    "expected_loss": -0.003,
+    "fx_return": 0.0026,
+    "total_return": 0.0235
+  },
+  {
+    "asset": "Gov Bonds AA 4 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0295,
+    "rolldown": 0.0022,
+    "curve_change": 0.0031,
+    "expected_loss": -0.003,
+    "fx_return": 0.0036,
+    "total_return": 0.0354
+  },
+  {
+    "asset": "Gov Bonds AAA 10 Years EUR",
+    "currency": "EUR",
+    "carry": 0.022,
+    "rolldown": 0.0012,
+    "curve_change": 0.003,
+    "expected_loss": -0.0039,
+    "fx_return": 0.0018,
+    "total_return": 0.0235
+  },
+  {
+    "asset": "Gov Bonds AAA 15 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0292,
+    "rolldown": 0.0037,
+    "curve_change": -0.0006,
+    "expected_loss": -0.0023,
+    "fx_return": 0.0039,
+    "total_return": 0.0339
+  },
+  {
+    "asset": "Gov Bonds AAA 4 Years EUR",
+    "currency": "EUR",
+    "carry": 0.0351,
+    "rolldown": 0.0004,
+    "curve_change": 0.0026,
+    "expected_loss": -0.003,
+    "fx_return": 0.0048,
+    "total_return": 0.0399
+  },
+  {
+    "asset": "US Gov Bonds 1-3 Years HEUR",
+    "currency": "EUR",
+    "carry": 0.0338,
+    "rolldown": 0.0017,
+    "curve_change": 0.0031,
+    "expected_loss": -0.0036,
+    "fx_return": 0.003,
+    "total_return": 0.0372
+  },
+  {
+    "asset": "US Gov Bonds HEUR",
+    "currency": "EUR",
+    "carry": 0.0337,
+    "rolldown": 0.0016,
+    "curve_change": 0.001,
+    "expected_loss": -0.0038,
+    "fx_return": 0.0033,
+    "total_return": 0.0368
+  },
+  {
+    "asset": "EFFAS US Gov Bonds 1-5 Years USD",
+    "currency": "USD",
+    "carry": 0.0257,
+    "rolldown": 0.0014,
+    "curve_change": 0.0016,
+    "expected_loss": -0.0045,
+    "fx_return": 0.0021,
+    "total_return": 0.0255
+  },
+  {
+    "asset": "US Gov Bonds USD",
+    "currency": "USD",
+    "carry": 0.0325,
+    "rolldown": 0.0012,
+    "curve_change": 0.0003,
+    "expected_loss": -0.0036,
+    "fx_return": 0.0033,
+    "total_return": 0.0337
+  },
+  {
+    "asset": "US Gov Bonds 1-3 Years USD",
+    "currency": "USD",
+    "carry": 0.0297,
+    "rolldown": 0.0022,
+    "curve_change": 0.0001,
+    "expected_loss": -0.0034,
+    "fx_return": 0.0038,
+    "total_return": 0.0324
+  },
+  {
+    "asset": "US Gov Bonds 10+ Years USD",
+    "currency": "USD",
+    "carry": 0.0263,
+    "rolldown": 0.0018,
+    "curve_change": 0.0003,
+    "expected_loss": -0.0028,
+    "fx_return": 0.0043,
+    "total_return": 0.031
+  },
+  {
+    "asset": "US Gov Bonds 1-10 Years USD",
+    "currency": "USD",
+    "carry": 0.0315,
+    "rolldown": 0.0029,
+    "curve_change": 0.0017,
+    "expected_loss": -0.0036,
+    "fx_return": 0.0035,
+    "total_return": 0.0359
+  }
+]

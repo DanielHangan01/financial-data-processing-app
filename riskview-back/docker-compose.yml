@@ -1,0 +1,80 @@
+services:
+  db:
+    image: postgres:17.1
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASS}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 5s
+
+  redis:
+    image: ghcr.io/danielhangan01/riskview-back/redis:latest
+    container_name: redis_cache
+    command: redis-server /etc/redis/redis.conf --requirepass ${REDIS_PASSWORD}
+    ports:
+      - "6380:6380"
+    environment:
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+    healthcheck:
+      test: redis-cli -p 6380 -a ${REDIS_PASSWORD} --tls --cert /etc/redis/ssl/redis.crt --key /etc/redis/ssl/redis.key --cacert /etc/redis/ssl/ca.crt PING
+      interval: 10s
+      timeout: 5s
+      retries: 3
+
+  backend:
+    image: ghcr.io/danielhangan01/riskview-back/backend:${BACKEND_TAG}
+    environment:
+      - DB_HOST=${DB_HOST}
+      - DB_NAME=${DB_NAME}
+      - DB_USER=${DB_USER}
+      - DB_PASS=${DB_PASS}
+      - RESET_DB=${RESET_DB}
+      - POPULATE_DB=${POPULATE_DB}
+      - SECRET_KEY=${SECRET_KEY}
+      - ALGORITHM=${ALGORITHM}
+      - ACCESS_TOKEN_EXPIRE_MINUTES=${ACCESS_TOKEN_EXPIRE_MINUTES}
+      - REDIS_HOST=${REDIS_HOST}
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - FRONTEND_HOST=${FRONTEND_HOST}
+      - ROOT_PATH=${ROOT_PATH}
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    expose:
+      - "8000"
+    volumes:
+      - ./data:/app/data
+    ports:
+      - "${BACKEND_PORT}:8000"
+
+  frontend:
+    image: ghcr.io/danielhangan01/riskview-front/frontend:latest
+    expose:
+      - "3000"
+    ports:
+      - "${FRONTEND_PORT}:3000"
+
+  nginx-proxy:
+    image: ghcr.io/danielhangan01/riskview-back/nginx-proxy:latest
+    ports:
+      - "80:80"
+      - "443:443"
+    depends_on:
+      - backend
+      - frontend
+    volumes:
+      - /var/run/docker.sock:/tmp/docker.sock:ro
+
+volumes:
+  pgdata:

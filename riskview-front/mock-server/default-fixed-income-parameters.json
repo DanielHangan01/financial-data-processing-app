@@ -1,0 +1,766 @@
+{
+  "2023-09-30": {
+    "EMU": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.85 },
+        { "year": 2, "value": 1.9 },
+        { "year": 3, "value": 1.95 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.05 },
+        { "year": 6, "value": 2.1 },
+        { "year": 7, "value": 2.15 },
+        { "year": 8, "value": 2.2 },
+        { "year": 9, "value": 2.25 },
+        { "year": 10, "value": 2.3 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.87 },
+        { "year": 2, "value": 1.89 },
+        { "year": 3, "value": 1.92 },
+        { "year": 4, "value": 1.95 },
+        { "year": 5, "value": 1.98 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.03 },
+        { "year": 8, "value": 2.06 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.12 }
+      ]
+    },
+    "USA": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "UK": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.75 },
+        { "year": 2, "value": 1.8 },
+        { "year": 3, "value": 1.85 },
+        { "year": 4, "value": 1.9 },
+        { "year": 5, "value": 1.95 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.05 },
+        { "year": 8, "value": 2.1 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.2 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.77 },
+        { "year": 2, "value": 1.82 },
+        { "year": 3, "value": 1.87 },
+        { "year": 4, "value": 1.92 },
+        { "year": 5, "value": 1.97 },
+        { "year": 6, "value": 2.02 },
+        { "year": 7, "value": 2.07 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.17 },
+        { "year": 10, "value": 2.22 }
+      ]
+    },
+    "JP": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "MSCI EM": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.9 },
+        { "year": 2, "value": 1.95 },
+        { "year": 3, "value": 2.0 },
+        { "year": 4, "value": 2.05 },
+        { "year": 5, "value": 2.1 },
+        { "year": 6, "value": 2.15 },
+        { "year": 7, "value": 2.2 },
+        { "year": 8, "value": 2.25 },
+        { "year": 9, "value": 2.3 },
+        { "year": 10, "value": 2.35 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.92 },
+        { "year": 2, "value": 1.94 },
+        { "year": 3, "value": 1.97 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.03 },
+        { "year": 6, "value": 2.06 },
+        { "year": 7, "value": 2.09 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.18 }
+      ]
+    },
+    "China": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.1 },
+        { "year": 2, "value": 2.15 },
+        { "year": 3, "value": 2.2 },
+        { "year": 4, "value": 2.25 },
+        { "year": 5, "value": 2.3 },
+        { "year": 6, "value": 2.35 },
+        { "year": 7, "value": 2.4 },
+        { "year": 8, "value": 2.45 },
+        { "year": 9, "value": 2.5 },
+        { "year": 10, "value": 2.55 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.12 },
+        { "year": 2, "value": 2.17 },
+        { "year": 3, "value": 2.22 },
+        { "year": 4, "value": 2.27 },
+        { "year": 5, "value": 2.32 },
+        { "year": 6, "value": 2.37 },
+        { "year": 7, "value": 2.42 },
+        { "year": 8, "value": 2.47 },
+        { "year": 9, "value": 2.52 },
+        { "year": 10, "value": 2.57 }
+      ]
+    },
+    "Taiwan": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.7 },
+        { "year": 2, "value": 1.75 },
+        { "year": 3, "value": 1.8 },
+        { "year": 4, "value": 1.85 },
+        { "year": 5, "value": 1.9 },
+        { "year": 6, "value": 1.95 },
+        { "year": 7, "value": 2.0 },
+        { "year": 8, "value": 2.05 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.15 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.72 },
+        { "year": 2, "value": 1.77 },
+        { "year": 3, "value": 1.82 },
+        { "year": 4, "value": 1.87 },
+        { "year": 5, "value": 1.92 },
+        { "year": 6, "value": 1.97 },
+        { "year": 7, "value": 2.02 },
+        { "year": 8, "value": 2.07 },
+        { "year": 9, "value": 2.12 },
+        { "year": 10, "value": 2.17 }
+      ]
+    }
+  },
+  "2023-12-31": {
+    "EMU": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.85 },
+        { "year": 2, "value": 1.9 },
+        { "year": 3, "value": 1.95 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.05 },
+        { "year": 6, "value": 2.1 },
+        { "year": 7, "value": 2.15 },
+        { "year": 8, "value": 2.2 },
+        { "year": 9, "value": 2.25 },
+        { "year": 10, "value": 2.3 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.87 },
+        { "year": 2, "value": 1.89 },
+        { "year": 3, "value": 1.92 },
+        { "year": 4, "value": 1.95 },
+        { "year": 5, "value": 1.98 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.03 },
+        { "year": 8, "value": 2.06 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.12 }
+      ]
+    },
+    "USA": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "UK": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.75 },
+        { "year": 2, "value": 1.8 },
+        { "year": 3, "value": 1.85 },
+        { "year": 4, "value": 1.9 },
+        { "year": 5, "value": 1.95 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.05 },
+        { "year": 8, "value": 2.1 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.2 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.77 },
+        { "year": 2, "value": 1.82 },
+        { "year": 3, "value": 1.87 },
+        { "year": 4, "value": 1.92 },
+        { "year": 5, "value": 1.97 },
+        { "year": 6, "value": 2.02 },
+        { "year": 7, "value": 2.07 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.17 },
+        { "year": 10, "value": 2.22 }
+      ]
+    },
+    "JP": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "MSCI EM": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.9 },
+        { "year": 2, "value": 1.95 },
+        { "year": 3, "value": 2.0 },
+        { "year": 4, "value": 2.05 },
+        { "year": 5, "value": 2.1 },
+        { "year": 6, "value": 2.15 },
+        { "year": 7, "value": 2.2 },
+        { "year": 8, "value": 2.25 },
+        { "year": 9, "value": 2.3 },
+        { "year": 10, "value": 2.35 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.92 },
+        { "year": 2, "value": 1.94 },
+        { "year": 3, "value": 1.97 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.03 },
+        { "year": 6, "value": 2.06 },
+        { "year": 7, "value": 2.09 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.18 }
+      ]
+    },
+    "China": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.1 },
+        { "year": 2, "value": 2.15 },
+        { "year": 3, "value": 2.2 },
+        { "year": 4, "value": 2.25 },
+        { "year": 5, "value": 2.3 },
+        { "year": 6, "value": 2.35 },
+        { "year": 7, "value": 2.4 },
+        { "year": 8, "value": 2.45 },
+        { "year": 9, "value": 2.5 },
+        { "year": 10, "value": 2.55 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.12 },
+        { "year": 2, "value": 2.17 },
+        { "year": 3, "value": 2.22 },
+        { "year": 4, "value": 2.27 },
+        { "year": 5, "value": 2.32 },
+        { "year": 6, "value": 2.37 },
+        { "year": 7, "value": 2.42 },
+        { "year": 8, "value": 2.47 },
+        { "year": 9, "value": 2.52 },
+        { "year": 10, "value": 2.57 }
+      ]
+    },
+    "Taiwan": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.7 },
+        { "year": 2, "value": 1.75 },
+        { "year": 3, "value": 1.8 },
+        { "year": 4, "value": 1.85 },
+        { "year": 5, "value": 1.9 },
+        { "year": 6, "value": 1.95 },
+        { "year": 7, "value": 2.0 },
+        { "year": 8, "value": 2.05 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.15 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.72 },
+        { "year": 2, "value": 1.77 },
+        { "year": 3, "value": 1.82 },
+        { "year": 4, "value": 1.87 },
+        { "year": 5, "value": 1.92 },
+        { "year": 6, "value": 1.97 },
+        { "year": 7, "value": 2.02 },
+        { "year": 8, "value": 2.07 },
+        { "year": 9, "value": 2.12 },
+        { "year": 10, "value": 2.17 }
+      ]
+    }
+  },
+  "2024-03-31": {
+    "EMU": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.85 },
+        { "year": 2, "value": 1.9 },
+        { "year": 3, "value": 1.95 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.05 },
+        { "year": 6, "value": 2.1 },
+        { "year": 7, "value": 2.15 },
+        { "year": 8, "value": 2.2 },
+        { "year": 9, "value": 2.25 },
+        { "year": 10, "value": 2.3 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.87 },
+        { "year": 2, "value": 1.89 },
+        { "year": 3, "value": 1.92 },
+        { "year": 4, "value": 1.95 },
+        { "year": 5, "value": 1.98 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.03 },
+        { "year": 8, "value": 2.06 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.12 }
+      ]
+    },
+    "USA": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "UK": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.75 },
+        { "year": 2, "value": 1.8 },
+        { "year": 3, "value": 1.85 },
+        { "year": 4, "value": 1.9 },
+        { "year": 5, "value": 1.95 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.05 },
+        { "year": 8, "value": 2.1 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.2 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.77 },
+        { "year": 2, "value": 1.82 },
+        { "year": 3, "value": 1.87 },
+        { "year": 4, "value": 1.92 },
+        { "year": 5, "value": 1.97 },
+        { "year": 6, "value": 2.02 },
+        { "year": 7, "value": 2.07 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.17 },
+        { "year": 10, "value": 2.22 }
+      ]
+    },
+    "JP": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "MSCI EM": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.9 },
+        { "year": 2, "value": 1.95 },
+        { "year": 3, "value": 2.0 },
+        { "year": 4, "value": 2.05 },
+        { "year": 5, "value": 2.1 },
+        { "year": 6, "value": 2.15 },
+        { "year": 7, "value": 2.2 },
+        { "year": 8, "value": 2.25 },
+        { "year": 9, "value": 2.3 },
+        { "year": 10, "value": 2.35 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.92 },
+        { "year": 2, "value": 1.94 },
+        { "year": 3, "value": 1.97 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.03 },
+        { "year": 6, "value": 2.06 },
+        { "year": 7, "value": 2.09 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.18 }
+      ]
+    },
+    "China": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.1 },
+        { "year": 2, "value": 2.15 },
+        { "year": 3, "value": 2.2 },
+        { "year": 4, "value": 2.25 },
+        { "year": 5, "value": 2.3 },
+        { "year": 6, "value": 2.35 },
+        { "year": 7, "value": 2.4 },
+        { "year": 8, "value": 2.45 },
+        { "year": 9, "value": 2.5 },
+        { "year": 10, "value": 2.55 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.12 },
+        { "year": 2, "value": 2.17 },
+        { "year": 3, "value": 2.22 },
+        { "year": 4, "value": 2.27 },
+        { "year": 5, "value": 2.32 },
+        { "year": 6, "value": 2.37 },
+        { "year": 7, "value": 2.42 },
+        { "year": 8, "value": 2.47 },
+        { "year": 9, "value": 2.52 },
+        { "year": 10, "value": 2.57 }
+      ]
+    },
+    "Taiwan": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.7 },
+        { "year": 2, "value": 1.75 },
+        { "year": 3, "value": 1.8 },
+        { "year": 4, "value": 1.85 },
+        { "year": 5, "value": 1.9 },
+        { "year": 6, "value": 1.95 },
+        { "year": 7, "value": 2.0 },
+        { "year": 8, "value": 2.05 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.15 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.72 },
+        { "year": 2, "value": 1.77 },
+        { "year": 3, "value": 1.82 },
+        { "year": 4, "value": 1.87 },
+        { "year": 5, "value": 1.92 },
+        { "year": 6, "value": 1.97 },
+        { "year": 7, "value": 2.02 },
+        { "year": 8, "value": 2.07 },
+        { "year": 9, "value": 2.12 },
+        { "year": 10, "value": 2.17 }
+      ]
+    }
+  },
+  "2024-06-30": {
+    "EMU": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.85 },
+        { "year": 2, "value": 1.9 },
+        { "year": 3, "value": 1.95 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.05 },
+        { "year": 6, "value": 2.1 },
+        { "year": 7, "value": 2.15 },
+        { "year": 8, "value": 2.2 },
+        { "year": 9, "value": 2.25 },
+        { "year": 10, "value": 2.3 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.87 },
+        { "year": 2, "value": 1.89 },
+        { "year": 3, "value": 1.92 },
+        { "year": 4, "value": 1.95 },
+        { "year": 5, "value": 1.98 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.03 },
+        { "year": 8, "value": 2.06 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.12 }
+      ]
+    },
+    "USA": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "UK": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.75 },
+        { "year": 2, "value": 1.8 },
+        { "year": 3, "value": 1.85 },
+        { "year": 4, "value": 1.9 },
+        { "year": 5, "value": 1.95 },
+        { "year": 6, "value": 2.0 },
+        { "year": 7, "value": 2.05 },
+        { "year": 8, "value": 2.1 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.2 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.77 },
+        { "year": 2, "value": 1.82 },
+        { "year": 3, "value": 1.87 },
+        { "year": 4, "value": 1.92 },
+        { "year": 5, "value": 1.97 },
+        { "year": 6, "value": 2.02 },
+        { "year": 7, "value": 2.07 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.17 },
+        { "year": 10, "value": 2.22 }
+      ]
+    },
+    "JP": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.05 },
+        { "year": 2, "value": 2.1 },
+        { "year": 3, "value": 2.15 },
+        { "year": 4, "value": 2.2 },
+        { "year": 5, "value": 2.25 },
+        { "year": 6, "value": 2.3 },
+        { "year": 7, "value": 2.35 },
+        { "year": 8, "value": 2.4 },
+        { "year": 9, "value": 2.45 },
+        { "year": 10, "value": 2.5 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.07 },
+        { "year": 2, "value": 2.12 },
+        { "year": 3, "value": 2.17 },
+        { "year": 4, "value": 2.22 },
+        { "year": 5, "value": 2.27 },
+        { "year": 6, "value": 2.32 },
+        { "year": 7, "value": 2.37 },
+        { "year": 8, "value": 2.42 },
+        { "year": 9, "value": 2.47 },
+        { "year": 10, "value": 2.52 }
+      ]
+    },
+    "MSCI EM": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.9 },
+        { "year": 2, "value": 1.95 },
+        { "year": 3, "value": 2.0 },
+        { "year": 4, "value": 2.05 },
+        { "year": 5, "value": 2.1 },
+        { "year": 6, "value": 2.15 },
+        { "year": 7, "value": 2.2 },
+        { "year": 8, "value": 2.25 },
+        { "year": 9, "value": 2.3 },
+        { "year": 10, "value": 2.35 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.92 },
+        { "year": 2, "value": 1.94 },
+        { "year": 3, "value": 1.97 },
+        { "year": 4, "value": 2.0 },
+        { "year": 5, "value": 2.03 },
+        { "year": 6, "value": 2.06 },
+        { "year": 7, "value": 2.09 },
+        { "year": 8, "value": 2.12 },
+        { "year": 9, "value": 2.15 },
+        { "year": 10, "value": 2.18 }
+      ]
+    },
+    "China": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 2.1 },
+        { "year": 2, "value": 2.15 },
+        { "year": 3, "value": 2.2 },
+        { "year": 4, "value": 2.25 },
+        { "year": 5, "value": 2.3 },
+        { "year": 6, "value": 2.35 },
+        { "year": 7, "value": 2.4 },
+        { "year": 8, "value": 2.45 },
+        { "year": 9, "value": 2.5 },
+        { "year": 10, "value": 2.55 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 2.12 },
+        { "year": 2, "value": 2.17 },
+        { "year": 3, "value": 2.22 },
+        { "year": 4, "value": 2.27 },
+        { "year": 5, "value": 2.32 },
+        { "year": 6, "value": 2.37 },
+        { "year": 7, "value": 2.42 },
+        { "year": 8, "value": 2.47 },
+        { "year": 9, "value": 2.52 },
+        { "year": 10, "value": 2.57 }
+      ]
+    },
+    "Taiwan": {
+      "termView": "3M Interest Rate",
+      "quarterly": [
+        { "year": 1, "value": 1.7 },
+        { "year": 2, "value": 1.75 },
+        { "year": 3, "value": 1.8 },
+        { "year": 4, "value": 1.85 },
+        { "year": 5, "value": 1.9 },
+        { "year": 6, "value": 1.95 },
+        { "year": 7, "value": 2.0 },
+        { "year": 8, "value": 2.05 },
+        { "year": 9, "value": 2.1 },
+        { "year": 10, "value": 2.15 }
+      ],
+      "yearly": [
+        { "year": 1, "value": 1.72 },
+        { "year": 2, "value": 1.77 },
+        { "year": 3, "value": 1.82 },
+        { "year": 4, "value": 1.87 },
+        { "year": 5, "value": 1.92 },
+        { "year": 6, "value": 1.97 },
+        { "year": 7, "value": 2.02 },
+        { "year": 8, "value": 2.07 },
+        { "year": 9, "value": 2.12 },
+        { "year": 10, "value": 2.17 }
+      ]
+    }
+  }
+}
